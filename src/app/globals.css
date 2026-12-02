@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-slate-ink: #14191f;
+  --color-slate-deep: #1e2630;
+  --color-stone-bg: #f7f6f2;
+  --color-stone-soft: #efece5;
+  --color-stone-border: #dfd9ce;
+  --color-copper: #c2410c;
+  --color-copper-bright: #ea580c;
+  --color-copper-soft: #fff7ed;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #f7f6f2;
+    color: #14191f;
+  }
+
+  body {
+    font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    background-color: #f7f6f2;
+    color: #14191f;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Active body links: unmistakable underline + vibrant popup color on body */
+.body-link {
+  color: #b83708;
+  font-weight: 600;
+  text-decoration-line: underline;
+  text-decoration-color: #ea580c;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  background-color: rgba(251, 146, 60, 0.16);
+  padding: 0.05rem 0.3rem;
+  border-radius: 0.3rem;
+  transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  display: inline;
+}
+
+.body-link:hover,
+.body-link:focus-visible {
+  background-color: #ea580c;
+  color: #ffffff;
+  text-decoration-color: #ffffff;
+  box-shadow: 0 3px 12px rgba(234, 88, 12, 0.35);
+  outline: none;
+}
+
+.body-link-dark {
+  color: #fdba74;
+  font-weight: 600;
+  text-decoration-line: underline;
+  text-decoration-color: #fb923c;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  background-color: rgba(234, 88, 12, 0.22);
+  padding: 0.05rem 0.3rem;
+  border-radius: 0.3rem;
+  transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+.body-link-dark:hover,
+.body-link-dark:focus-visible {
+  background-color: #f97316;
+  color: #14191f;
+  text-decoration-color: #14191f;
+  box-shadow: 0 3px 12px rgba(249, 115, 22, 0.45);
+  outline: none;
+}
+
+/* Subtle architectural grid texture */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 25, 31, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 25, 31, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-architectural-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}

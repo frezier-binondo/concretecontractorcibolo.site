@@ -22,7 +22,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.domain),
   title: {
-    default: 'Valleyrock Concrete Cibolo',
+    default: 'Concrete Contractor Cibolo',
     template: '%s',
   },
   description:

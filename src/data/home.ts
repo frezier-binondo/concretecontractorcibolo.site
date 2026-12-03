@@ -1,7 +1,7 @@
 import { ContentSection, FAQItem } from '@/types/content';
 
 export const HOME_METADATA = {
-  title: 'Valleyrock Concrete Cibolo',
+  title: 'Concrete Contractor Cibolo',
   description:
     'Trusted concrete contractor in Cibolo, Schertz & NE San Antonio. Driveways, patios, slabs, foundations & leveling. Call +1 (726) 268-4248 for a direct phone quote.',
   h1: 'Concrete Contractor Serving Cibolo & Northeast San Antonio',

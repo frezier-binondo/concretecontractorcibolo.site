@@ -13,13 +13,14 @@ import {
 } from 'lucide-react';
 import { CALLER_CHECKLIST, SITE_CONFIG } from '@/lib/site-config';
 import { RichText } from '@/components/RichText';
+import { QuoteForm } from '@/components/QuoteForm';
 import { JsonLd } from '@/components/JsonLd';
 import { FadeInUp } from '@/components/MotionPrimitives';
 
 export const metadata: Metadata = {
   title: 'Contact Valleyrock Concrete Cibolo | Call +1 (726) 268-4248',
   description:
-    'Phone-only concrete contractor serving Cibolo, Schertz, Selma, New Braunfels, Universal City & Converse. View our map & call +1 (726) 268-4248.',
+    'Request a free concrete estimate or call +1 (726) 268-4248. Serving Cibolo, Schertz, Selma, New Braunfels, Universal City & Converse, TX.',
   alternates: {
     canonical: `${SITE_CONFIG.domain}/contact`,
   },
@@ -55,15 +56,15 @@ export default function ContactPage() {
             <FadeInUp className="lg:col-span-7">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-400/35 bg-orange-500/15 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-orange-300">
                 <ShieldCheck className="h-3.5 w-3.5" />
-                Direct Phone-Only Scheduling — Zero Lead Forms
+                Direct Phone &amp; Fast Online Concrete Estimates
               </span>
               <h1 className="mt-4 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
-                Contact Valleyrock Concrete Cibolo Directly by Phone
+                Contact Valleyrock Concrete Cibolo
               </h1>
               <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-300">
-                We do not bury homeowners inside slow web contact forms or third-party lead
-                brokers. Call our Cibolo estimating line directly to discuss your driveway, patio,
-                slab, or repair—and schedule a free on-site laser elevation measurement.
+                Call our Cibolo estimating line directly or send your project details using the
+                quick form below. We review driveways, patios, slabs, and repairs across Cibolo
+                and Northeast San Antonio and schedule free on-site laser measurements.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -110,22 +111,31 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Main Content: What to Have Ready + Problem/Pro + Interactive Map */}
+      {/* Main Content: Estimate Form + Checklist + Interactive Map */}
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
-            {/* Left Column: Caller Checklist & Phone-First Guide */}
+            {/* Left Column: Free Concrete Estimate Form + Caller Checklist */}
             <div className="space-y-8 lg:col-span-6">
-              <FadeInUp className="rounded-3xl border border-orange-200 bg-copper-soft p-6 sm:p-8">
+              <FadeInUp>
+                <QuoteForm
+                  sourcePage="Contact Us"
+                  defaultCity="Cibolo, TX"
+                  heading="Send Your Concrete Project Details"
+                  subheading="Complete the short form below and our Cibolo estimator will reach out promptly with next steps and a free on-site measurement."
+                />
+              </FadeInUp>
+
+              <FadeInUp delay={0.05} className="rounded-3xl border border-orange-200 bg-copper-soft p-6 sm:p-8">
                 <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-copper-bright text-white">
                   <ClipboardList className="h-5 w-5" />
                 </div>
                 <h2 className="mt-4 font-display text-2xl font-extrabold text-slate-ink">
-                  What to Have Ready Before You Call +1 (726) 268-4248
+                  What to Have Ready When Calling +1 (726) 268-4248
                 </h2>
                 <p className="mt-2 text-sm leading-relaxed text-slate-700">
-                  Having these five quick notes ready lets our estimator give you honest local
-                  ranges in minutes—with zero paperwork or web forms:
+                  Prefer to talk right away? Having these five quick notes ready lets our estimator
+                  give you honest local ranges in minutes:
                 </p>
                 <ol className="mt-5 space-y-4">
                   {CALLER_CHECKLIST.map((item, idx) => (

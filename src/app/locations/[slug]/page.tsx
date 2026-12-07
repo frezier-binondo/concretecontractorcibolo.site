@@ -8,6 +8,7 @@ import { SERVICES } from '@/data/services';
 import { SITE_CONFIG } from '@/lib/site-config';
 import { EditorialSection } from '@/components/EditorialSection';
 import { PhoneBanner, ProblemProCallerGrid } from '@/components/PhoneCta';
+import { QuoteForm } from '@/components/QuoteForm';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { JsonLd } from '@/components/JsonLd';
 import { FadeInUp, HoverCard } from '@/components/MotionPrimitives';
@@ -296,6 +297,18 @@ export default async function LocationDetailPage({
         </div>
       </section>
 
+      {/* City Free Estimate Form */}
+      <section className="border-t border-stone-border bg-stone-soft/75 py-16">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <QuoteForm
+            sourcePage={`Location: ${loc.city}, ${loc.state}`}
+            defaultCity={`${loc.city}, ${loc.state}`}
+            heading={`Request a Free Concrete Estimate in ${loc.city}, ${loc.state}`}
+            subheading={`Tell us about your driveway, patio, slab, or repair project in ${loc.city}. Our Cibolo estimator will respond quickly, or call ${SITE_CONFIG.phoneDisplay} directly.`}
+          />
+        </div>
+      </section>
+
       {/* City FAQ */}
       <section className="py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -309,7 +322,7 @@ export default async function LocationDetailPage({
       <div className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
         <PhoneBanner
           heading={`Need a Reliable Concrete Contractor in ${loc.city}, TX?`}
-          subheading={`Call ${SITE_CONFIG.phoneDisplay} for fast phone-first estimating in ${loc.city}. No web forms—just honest specs and a free on-site laser check.`}
+          subheading={`Call ${SITE_CONFIG.phoneDisplay} or submit the ${loc.city} estimate form above for honest specs and a free on-site laser check.`}
         />
       </div>
     </>

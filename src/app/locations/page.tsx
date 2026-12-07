@@ -11,6 +11,7 @@ import {
 import { SITE_CONFIG } from '@/lib/site-config';
 import { EditorialSection } from '@/components/EditorialSection';
 import { PhoneBanner } from '@/components/PhoneCta';
+import { QuoteForm } from '@/components/QuoteForm';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { JsonLd } from '@/components/JsonLd';
 import {
@@ -187,6 +188,18 @@ export default function LocationsHubPage() {
           tinted={idx % 2 === 0}
         />
       ))}
+
+      {/* Locations Hub Free Estimate Form */}
+      <section className="border-t border-stone-border bg-stone-soft/75 py-16">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <QuoteForm
+            sourcePage="Locations Hub"
+            defaultCity="Cibolo, TX"
+            heading="Request a Free Estimate Anywhere in Our Service Area"
+            subheading="Serving Cibolo, Schertz, Selma, New Braunfels, Universal City, Converse, and nearby neighborhoods. Send your project details or call +1 (726) 268-4248."
+          />
+        </div>
+      </section>
 
       {/* Locations FAQ */}
       <section className="py-16">

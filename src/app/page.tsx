@@ -8,7 +8,6 @@ import {
   ShieldCheck,
   Ruler,
   Layers,
-  CheckCircle2,
   BookOpen,
 } from 'lucide-react';
 import {
@@ -23,6 +22,7 @@ import { BLOG_POSTS } from '@/data/blog';
 import { SITE_CONFIG } from '@/lib/site-config';
 import { EditorialSection } from '@/components/EditorialSection';
 import { PhoneBanner, ProblemProCallerGrid } from '@/components/PhoneCta';
+import { QuoteForm } from '@/components/QuoteForm';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { JsonLd } from '@/components/JsonLd';
 import {
@@ -107,7 +107,7 @@ export default function HomePage() {
               <div className="mt-7 flex flex-wrap gap-x-6 gap-y-2.5 text-xs font-semibold text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.75)]">
                 <span className="inline-flex items-center gap-1.5">
                   <ShieldCheck className="h-4 w-4 text-orange-400" />
-                  Phone-Only Estimating — No Lead Forms
+                  Direct Phone &amp; Fast Online Estimates
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Layers className="h-4 w-4 text-orange-400" />
@@ -120,47 +120,16 @@ export default function HomePage() {
               </div>
             </FadeInUp>
 
-            {/* Right Quick-Scan Phone Card */}
-            <FadeInUp delay={0.12} className="lg:col-span-5">
-              <div className="rounded-3xl border border-white/25 bg-slate-ink/80 p-6 shadow-2xl backdrop-blur-md sm:p-7">
-                <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-orange-400">
-                  Fast Mobile Call Guide
-                </p>
-                <h2 className="mt-2 font-display text-2xl font-extrabold text-white">
-                  Speak Directly to Our Cibolo Concrete Estimator
-                </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-stone-300">
-                  Skip slow quote forms. One 5-minute call gives you realistic local pricing ranges
-                  and books a free on-site laser elevation check.
-                </p>
-
-                <ul className="mt-5 space-y-2.5 text-sm text-stone-200">
-                  {[
-                    'Your city & neighborhood (Cibolo, Schertz, Selma, etc.)',
-                    'Rough length & width (no exact tape needed yet)',
-                    'Old concrete tear-out or fresh dirt excavation',
-                    'Heaviest vehicle load & preferred finish',
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-2.5">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-orange-400" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="mt-6 border-t border-white/10 pt-5">
-                  <a
-                    href={SITE_CONFIG.phoneHref}
-                    className="flex w-full items-center justify-center gap-2.5 rounded-xl bg-white py-3.5 font-display text-lg font-extrabold text-slate-ink transition hover:bg-orange-400 hover:text-slate-ink"
-                  >
-                    <Phone className="h-5 w-5 text-copper" />
-                    {SITE_CONFIG.phoneDisplay}
-                  </a>
-                  <p className="mt-2 text-center text-xs text-stone-400">
-                    Mon–Fri 7 AM–7 PM · Sat 8 AM–5 PM · Serving Cibolo &amp; NE San Antonio
-                  </p>
-                </div>
-              </div>
+            {/* Right Free Estimate Form */}
+            <FadeInUp delay={0.12} className="lg:col-span-5" id="quote-form">
+              <QuoteForm
+                variant="dark"
+                compact
+                sourcePage="Homepage"
+                defaultCity="Cibolo, TX"
+                heading="Get Your Free Cibolo Concrete Quote"
+                subheading="Call +1 (726) 268-4248 now or send your project details below for a fast callback and free on-site laser check."
+              />
             </FadeInUp>
           </div>
         </div>

@@ -124,8 +124,8 @@ export default function FaqPage() {
 
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <PhoneBanner
-          heading="Have a Question Not Listed Above? Call Us Directly"
-          subheading="No forms and no waiting for email replies. Tap +1 (726) 268-4248 to talk straight to Valleyrock Concrete Cibolo."
+          heading="Have a Question Not Listed Above? Call or Request a Quote"
+          subheading="Tap +1 (726) 268-4248 to talk straight to Valleyrock Concrete Cibolo, or submit your project details on our Contact page."
         />
       </div>
     </>

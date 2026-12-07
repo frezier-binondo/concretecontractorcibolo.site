@@ -11,7 +11,8 @@ export const SITE_CONFIG = {
   counties: 'Guadalupe, Bexar & Comal Counties',
   mapShareUrl: 'https://maps.app.goo.gl/j3YHSV5Es2ePwtKA6',
   mapEmbedUrl:
-    'https://maps.google.com/maps?q=29.559807,-98.185793+(Valleyrock+Concrete+Cibolo)&z=12&output=embed',
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d222000!2d-98.3506035!3d29.5597053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6c0de3e2a6fa5073%3A0x950f144ac54118c7!2sValleyrock%20Concrete%20Cibolo!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus',
+  notificationEmail: 'Fndpros@gmail.com',
   coordinates: {
     lat: 29.559807,
     lng: -98.185793,

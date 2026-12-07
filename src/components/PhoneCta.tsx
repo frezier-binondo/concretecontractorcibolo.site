@@ -10,9 +10,9 @@ interface PhoneBannerProps {
 }
 
 export function PhoneBanner({
-  eyebrow = 'Phone-Only Direct Concrete Estimator — Zero Lead Forms',
+  eyebrow = 'Direct Local Concrete Estimator — Cibolo & NE San Antonio',
   heading = 'Ready for Straight Concrete Pricing in Cibolo & NE San Antonio?',
-  subheading = 'Speak directly with our local Cibolo crew lead. Share your city, rough dimensions, and current slab condition for honest ballpark ranges and a free on-site laser elevation check.',
+  subheading = 'Speak directly with our local Cibolo crew lead or submit your project details on our Home, Locations, or Contact page for honest ballpark ranges and a free on-site laser elevation check.',
 }: PhoneBannerProps) {
   return (
     <FadeInUp>
@@ -51,7 +51,7 @@ export function PhoneBanner({
               <span>{SITE_CONFIG.phoneDisplay}</span>
             </a>
             <p className="text-center text-xs text-stone-400 lg:text-right">
-              Tap to dial directly on mobile · No web forms · No call centers
+              Tap to dial directly on mobile · Free on-site measurements · Local Cibolo crew
             </p>
           </div>
         </div>

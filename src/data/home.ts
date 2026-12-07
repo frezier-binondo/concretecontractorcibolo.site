@@ -23,7 +23,7 @@ export const HOME_PROBLEM_TRIAD = {
   ],
   callerReadyTitle: 'What to Have Ready Before Calling +1 (726) 268-4248',
   callerReadyIntro:
-    'We operate phone-first with zero slow web forms so you speak straight to an experienced concrete estimator. Having five quick details ready lets us give realistic pricing ranges and schedule an on-site laser elevation check:',
+    'Whether you call directly or submit our quick estimate form above, having five fast details ready lets our Cibolo estimator give realistic pricing ranges and schedule an on-site laser elevation check:',
 };
 
 export const HOME_SECTIONS: ContentSection[] = [
@@ -91,7 +91,7 @@ export const HOME_SECTIONS: ContentSection[] = [
     paragraphs: [
       'If you collect three quotes for a driveway, patio, or shop slab in Guadalupe County, one bid will almost always come in suspiciously low. In concrete construction, raw ready-mix cubic yardage and steel rebar prices are fixed by local suppliers—meaning a lowball bid only achieves its discount by cutting corners you cannot see once the wet mud is poured. Common shortcuts include pouring 3 inches thick in the middle while leaving 4 inches only at the perimeter form boards, skipping crushed base compaction, using flimsy wire mesh left flat on the dirt, watering down the concrete truck drum to make raking faster, or spacing control joints too far apart.',
       'Valleyrock Concrete Cibolo refuses to build throwaway flatwork. We verify concrete mix tickets from reputable local ready-mix plants, tie structural rebar grids at consistent spacing on proper chairs, inspect form elevations before pouring a single yard, and maintain strict water-to-cement ratios that maximize compressive strength and surface abrasion resistance. Every crew lead communicates clearly in plain English, protects adjacent stucco, brick, garage doors, and landscaping with poly sheeting, and leaves your yard clean when forms come off.',
-      'Because we run a phone-only scheduling desk rather than outsourcing leads to third-party call centers, the same local concrete team that quotes your slab is the team accountable for inspecting the base and finishing the pour. Have questions about concrete curing times, HOA guidelines, or realistic costs? Explore our [Cibolo concrete FAQ](/faq) or read field guides on our [concrete blog](/blog), then tap +1 (726) 268-4248 to talk through your project directly with our local estimator.',
+      'Because we run a local Cibolo estimating desk rather than outsourcing leads to third-party call centers, the same concrete team that quotes your slab is the team accountable for inspecting the base and finishing the pour. Have questions about concrete curing times, HOA guidelines, or realistic costs? Explore our [Cibolo concrete FAQ](/faq) or read field guides on our [concrete blog](/blog), then call +1 (726) 268-4248 or submit the estimate form above to connect directly with our local estimator.',
     ],
     bullets: [
       'Transparent written specifications: exact PSI, slab thickness, rebar grid spacing, and base rock depth.',
@@ -118,7 +118,7 @@ export const HOME_QUICK_FAQS: FAQItem[] = [
   {
     question: 'How do I get a concrete estimate from Valleyrock Concrete Cibolo?',
     answer:
-      'Call +1 (726) 268-4248 directly—we are a phone-only concrete contractor with no slow web forms. Share your city, approximate dimensions, and whether old concrete needs tear-out. We give a realistic ballpark on the call and schedule a free on-site laser measurement for an exact written quote.',
+      'Call +1 (726) 268-4248 directly or submit our quick estimate form at the top of the page. Share your city, approximate dimensions, and whether old concrete needs tear-out. We give realistic local pricing guidance quickly and schedule a free on-site laser measurement for an exact written quote.',
   },
   {
     question: 'Which cities do you serve around Cibolo, TX?',

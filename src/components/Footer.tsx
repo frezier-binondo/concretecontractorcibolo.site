@@ -18,8 +18,8 @@ export function Footer() {
               <p className="mt-4 text-sm leading-relaxed text-stone-400">
                 Engineered residential and commercial concrete contractor serving Cibolo,
                 Schertz, Selma, New Braunfels, Universal City, and Converse, TX. Built for
-                Guadalupe &amp; Bexar County clay soils—with direct phone-only estimating and
-                zero lead forms.
+                Guadalupe &amp; Bexar County clay soils—with direct phone estimates and fast
+                online quote requests.
               </p>
 
               <div className="mt-6 space-y-3 rounded-2xl border border-white/10 bg-slate-deep p-5">

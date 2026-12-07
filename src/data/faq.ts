@@ -6,7 +6,7 @@ export const FAQ_METADATA = {
     '10 straight answers on concrete driveways, patios, slabs, Cibolo permits, clay soil cracking, curing times & leveling. Call +1 (726) 268-4248.',
   h1: 'Frequently Asked Concrete Questions for Cibolo & NE San Antonio',
   heroLead:
-    'Ten direct, no-fluff answers covering slab thickness, clay soil prep, city permits, curing wait times, and how to get fast phone pricing with zero lead forms.',
+    'Ten direct, no-fluff answers covering slab thickness, clay soil prep, city permits, curing wait times, and how to get fast local concrete pricing.',
 };
 
 export const FAQ_INTRO_PARAGRAPHS: string[] = [
@@ -16,9 +16,9 @@ export const FAQ_INTRO_PARAGRAPHS: string[] = [
 
 export const MAIN_TEN_FAQS: FAQItem[] = [
   {
-    question: '1. Why is Valleyrock Concrete Cibolo phone-only instead of using online quote forms?',
+    question: '1. How quickly can I get a concrete estimate from Valleyrock Concrete Cibolo?',
     answer:
-      'Concrete pricing depends on real site details—clay vs. limestone soil, truck chute access, drainage slope, and whether old flatwork needs tear-out. Online forms usually bounce between slow sales bots for days without giving real numbers. Calling +1 (726) 268-4248 connects you straight to a local estimator who can discuss realistic ballpark pricing in five minutes and book a free on-site laser measurement.',
+      'You can call +1 (726) 268-4248 directly to speak with a local estimator in minutes, or submit our short estimate form on the Homepage, Locations pages, or Contact page for a prompt callback. Share your city, rough dimensions, and current slab condition so we can schedule your free on-site laser elevation check.',
   },
   {
     question: '2. How thick should a concrete driveway, patio, or workshop slab be in Cibolo, TX?',

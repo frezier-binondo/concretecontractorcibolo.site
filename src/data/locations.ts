@@ -160,7 +160,7 @@ export const LOCATIONS: LocationItem[] = [
         imageAlt: 'Valleyrock Concrete finishers edging a freshly poured slab for a Selma area property',
         paragraphs: [
           'Because Selma borders [Schertz, TX](/locations/schertz-tx) and sits right down the corridor from [New Braunfels, TX](/locations/new-braunfels-tx) and [Universal City, TX](/locations/universal-city-tx), our ready-mix concrete deliveries reach Selma job sites fresh and cool—preventing rapid flash-setting and weak watered-down pours during brutal July and August afternoons.',
-          'Skip multi-day web forms and third-party lead aggregators. Walk your yard, note your approximate square footage and finish preference, and call +1 (726) 268-4248 to talk straight to our estimator about realistic pricing and next-week walkthrough availability in Selma, TX.',
+          'Skip third-party lead aggregators. Walk your yard, note your approximate square footage and finish preference, and call +1 (726) 268-4248 or submit the Selma quote form below to connect straight with our local estimator.',
         ],
       },
     ],
@@ -249,7 +249,7 @@ export const LOCATIONS: LocationItem[] = [
         imageAlt: 'Ready-mix concrete delivery staged cleanly for a New Braunfels pour',
         paragraphs: [
           'Homeowners in New Braunfels appreciate straight talk: exact slab thickness in inches, exact concrete PSI rating, exact rebar gauge and spacing, and clean job-site wrap-up with zero leftover form stakes or washed-out concrete slurry dumped in flowerbeds. Situated just minutes south via I-35 and FM 1103 through [Schertz, TX](/locations/schertz-tx) and [Selma, TX](/locations/selma-tx), our crews bring dependable start dates and local ready-mix supplier relationships right to your driveway.',
-          'Ready to price your New Braunfels patio, shop slab, or driveway? Skip web forms—note your neighborhood, rough length and width, and desired finish, then call +1 (726) 268-4248 to speak directly with our estimator today.',
+          'Ready to price your New Braunfels patio, shop slab, or driveway? Note your neighborhood, rough length and width, and desired finish—then call +1 (726) 268-4248 or submit the estimate form below to connect directly with our estimator today.',
         ],
       },
     ],
@@ -337,7 +337,7 @@ export const LOCATIONS: LocationItem[] = [
         imageAlt: 'Local Texas concrete crew specialist reviewing site measurements in Universal City',
         paragraphs: [
           'Situated right next to [Schertz, TX](/locations/schertz-tx) and [Converse, TX](/locations/converse-tx)—and less than fifteen minutes from our Cibolo home base—Universal City gets prompt walkthrough scheduling and clean multi-day turnarounds, which is especially helpful for JBSA-Randolph families working around tight PCS move dates or home-inspection repair windows.',
-          'No online forms or slow quote portals: just walk out to your driveway, walkway, or patio, jot down approximate feet and problem spots, and call +1 (726) 268-4248 to talk directly with our estimator today.',
+          'Walk out to your driveway, walkway, or patio, jot down approximate feet and problem spots, and call +1 (726) 268-4248 or submit the Universal City estimate form below to connect directly with our estimator today.',
         ],
       },
     ],
@@ -426,7 +426,7 @@ export const LOCATIONS: LocationItem[] = [
         imageAlt: 'Ready-mix concrete mixer dispatched rapidly to Converse from Northeast San Antonio plants',
         paragraphs: [
           'Just down FM 78 and FM 1976 from our Cibolo base and bordering [Universal City, TX](/locations/universal-city-tx) and [Schertz, TX](/locations/schertz-tx), Converse is part of our core daily coverage zone. You get rapid site visits, fresh local ready-mix deliveries, neat edge backfill cleanup, and zero surprise change orders.',
-          'Call +1 (726) 268-4248 right now—no lead forms, no call centers. Tell us your Converse neighborhood, rough project size, and whether old concrete needs removal, and we will walk you through clear options on the spot.',
+          'Call +1 (726) 268-4248 right now or submit our Converse estimate form below—no call centers, no lead brokers. Tell us your Converse neighborhood, rough project size, and whether old concrete needs removal, and we will walk you through clear options.',
         ],
       },
     ],

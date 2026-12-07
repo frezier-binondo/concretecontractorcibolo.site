@@ -89,7 +89,7 @@ export const LOCATIONS_HUB_SECTIONS: ContentSection[] = [
       'Direct service across Cibolo, Schertz, Selma, New Braunfels, Universal City, and Converse.',
       'Extended coverage for Live Oak, Garden Ridge, Marion, and Guadalupe County acreage pours.',
       'Same-week on-site laser elevation measurements and transparent written specifications.',
-      'Phone-only estimating at +1 (726) 268-4248 — fast answers with zero lead forms.',
+      'Direct estimating at +1 (726) 268-4248 or via our online quote form — fast local responses.',
     ],
   },
 ];

@@ -28,7 +28,7 @@ export function Header() {
           <div className="hidden items-center gap-4 md:flex">
             <span className="inline-flex items-center gap-1.5 text-stone-300">
               <ShieldCheck className="h-3.5 w-3.5 text-orange-400" />
-              Phone-Only Direct Estimating — Zero Web Forms
+              Free Local Concrete Estimates — Call or Request Online
             </span>
             <a
               href={SITE_CONFIG.phoneHref}
